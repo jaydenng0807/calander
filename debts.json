@@ -1,36 +1,16 @@
 {
   "currency": "HKD",
-  "updated": "2026-11-01T09:03:00+08:00",
+  "updated": "2026-12-01T09:03:00+08:00",
   "interestRate": 0.04,
   "interestDay": 1,
   "interestTime": "09:03",
   "timezone": "Asia/Hong_Kong",
-  "nextInterest": "2026-12-01T09:03:00+08:00",
+  "nextInterest": "2027-01-01T09:03:00+08:00",
   "people": [
-    {
-      "id": "evander",
-      "name": "Evander",
-      "balance": 58.69
-    },
-    {
-      "id": "liam",
-      "name": "Liam",
-      "balance": 188.86
-    },
-    {
-      "id": "colby",
-      "name": "Colby",
-      "balance": 176.06
-    },
-    {
-      "id": "jameson",
-      "name": "Jameson",
-      "balance": 128.04
-    },
-    {
-      "id": "scout",
-      "name": "Scout",
-      "balance": 90.7
-    }
+    { "id": "evander", "name": "Evander", "balance": 61.04 },
+    { "id": "liam", "name": "Liam", "balance": 196.41 },
+    { "id": "colby", "name": "Colby", "balance": 183.10 },
+    { "id": "jameson", "name": "Jameson", "balance": 133.16 },
+    { "id": "scout", "name": "Scout", "balance": 94.33 }
   ]
 }
